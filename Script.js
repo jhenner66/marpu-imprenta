@@ -5,10 +5,10 @@
     'use strict';
 
     const WHATSAPP_NUMBER = '51972687772';
-    // Endpoint del proxy seguro de IA:
-    // - En Vercel o servidor local (dev_server.py): dejar '/api/chat'
-    // - En GitHub Pages externo: puedes cambiarlo por 'https://tu-proyecto.vercel.app/api/chat'
-    const AI_PROXY_URL = '/api/chat';
+    // Endpoint del proxy seguro de IA (usa Vercel automáticamente también desde GitHub Pages)
+    const AI_PROXY_URL = window.location.hostname.endsWith('github.io')
+        ? 'https://marpu-imprenta.vercel.app/api/chat'
+        : '/api/chat';
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     // Año dinámico en footer
