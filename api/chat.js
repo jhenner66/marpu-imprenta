@@ -9,6 +9,8 @@ Tu objetivo es asesorar a empresas y clientes particulares con respuestas breves
 - Responde en español, en máximo 3 o 4 oraciones fáciles de leer en un chat.`;
 
 const ALLOWED_ORIGINS = [
+    'https://marpu.me',
+    'https://www.marpu.me',
     'https://jhenner66.github.io',
     'http://127.0.0.1:8765',
     'http://localhost:8765'
